@@ -2,7 +2,7 @@
 
 A responsive, dependency-free portfolio for a Senior Full-Stack & AI/Agent Engineer.
 
-Original project artwork was generated specifically for this portfolio and is stored in `output/imagegen/`.
+Original project artwork was generated specifically for this portfolio. The deployment-ready product mockups are stored at the project root as `project-agent.webp`, `project-chatbot.webp`, `project-ml.webp`, and `hero-dashboard.webp` so they can be uploaded individually without creating folders.
 
 ## Run locally
 
